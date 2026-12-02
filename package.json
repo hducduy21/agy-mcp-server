@@ -1,0 +1,12 @@
+{
+  "name": "agy-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server that lets other agents drive the Antigravity CLI (agy)",
+  "type": "module",
+  "bin": { "agy-mcp-server": "src/index.js" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  }
+}
